@@ -32,3 +32,9 @@ Trong GTA 5 khi save game thì cũng là lúc nhân vật chính sẽ đi ngủ,
 Trên thực tế, diễn viên đóng vai Franklin trong GTA 5 có họ hàng với diễn viên đóng vai CJ trong GTA: San Andreas thì đúng hơn. Theo đó, ngoài đời Shawn Fonteno (Franklin) là em họ của Young Malay (CJ), trong khi cả hai tựa game GTA 5 và GTA: San Andreas đều lấy chung một bối cảnh là Los Santos. "Oh Yead! My brother from another mother!".
 
 **BÀI VIẾT THAM KHẢO:**
+
+[Mã bất tử GTA Vice City — Mã cheat game GTA 4, GTA 5](https://www.flickr.com/groups/3962846@N21/discuss/72157674901640788/)
+
+[Cấu hình tối thiểu cho PC chơi game GTA 5](https://grandtheftautotips.quora.com/Cau-hinh-toi-thieu-cho-PC-choi-game-GTA-V-duoi-10-trieu)
+
+[Khám phá một trong những Map ẩn vô cùng thú vị GTA 5](https://medium.com/@dangnguyenguitar1/kham-pha-map-an-gta-5-c1bc79f09483)
